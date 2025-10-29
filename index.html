@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@3.9.4/dist/full.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/984b63aceb.js" crossorigin="anonymous"></script>
+  <style>
+    .font-manrope {
+      font-family: 'Manrope', sans-serif;
+    }
+  </style>
+
+</head>
+
+<body class="font-manrope">
+  <header class="container mx-auto w-11/12 lg:w-9/12 my-5">
+    <div class="navbar bg-base-100">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <label tabindex="0" class="btn btn-ghost lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+            </svg>
+          </label>
+          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+            <li><a class="text-red-500">Home</a></li>
+            <li><a>About</a></li>
+            <li><a>Page</a></li>
+            <li><a>Blog</a></li>
+            <li><a>Contact</a></li>
+          </ul>
+        </div>
+        <a class="btn btn-ghost normal-case text-xl lg:text-3xl font-extrabold">Hockey<span
+            class="text-red-500 text-xl lg:text-3xl">'</span>s</a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a class="text-red-500">Home</a></li>
+          <li><a>About</a></li>
+          <li><a>Page</a></li>
+          <li><a>Blog</a></li>
+          <li><a>Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end gap-3">
+        <i class="hidden sm:block fa-solid fa-magnifying-glass text-2xl text-slate-400"></i>
+        <a class="btn btn-error">Get Ticket</a>
+      </div>
+    </div>
+  </header>
+  <main class="container mx-auto w-11/12 lg:w-9/12 my-5">
+    <!-- Banner Section -->
+    <section>
+      <div>
+        <div class="carousel w-full lg:h-[70vh]">
+          <div id="slide1" class="carousel-item relative w-full">
+            <img src="images/1.png" class="w-full" />
+            <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+              <a href="#slide4" class="btn btn-circle">❮</a>
+              <a href="#slide2" class="btn btn-circle">❯</a>
+            </div>
+          </div>
+          <div id="slide2" class="carousel-item relative w-full">
+            <img src="images/2.png" class="w-full" />
+            <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+              <a href="#slide1" class="btn btn-circle">❮</a>
+              <a href="#slide3" class="btn btn-circle">❯</a>
+            </div>
+          </div>
+          <div id="slide3" class="carousel-item relative w-full">
+            <img src="images/3.png" class="w-full" />
+            <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+              <a href="#slide2" class="btn btn-circle">❮</a>
+              <a href="#slide4" class="btn btn-circle">❯</a>
+            </div>
+          </div>
+          <div id="slide4" class="carousel-item relative w-full">
+            <img src="images/1.png" class="w-full" />
+            <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+              <a href="#slide3" class="btn btn-circle">❮</a>
+              <a href="#slide1" class="btn btn-circle">❯</a>
+            </div>
+          </div>
+        </div>
+        <div
+          class="lg:flex justify-end lg:absolute rounded-3xl bg-black lg:translate-x-full lg:-translate-y-48 lg:mt-0 mt-5">
+          <div class="p-4 w-auto">
+            <h3 class="text-xl mb-2 lg:mb-4 lg:text-2xl text-white">Meet all the heros from the filed</h3>
+            <p class="text-white text-sm lg:text-sm opacity-50 w-auto lg:w-[70vh]">Bobby Orr's dynamic defense changed
+              the game. Mario Lemieux's resilience and skill defined an era</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <hr class="border-dashed border-2 mt-10 mb-6 lg:mt-24 lg:mb-8">
+    <section>
+      <div>
+        <div class="text-center w-auto space-y-4">
+          <h2 class="text-xl lg:text-3xl font-extrabold">Professional Hockeys Club</h2>
+          <p class="text-sm lg:text-lg font-medium lg:w-3/5 m-auto opacity-80">Elite athletes showcase skill, teamwork,
+            and passion on ice. Pursuing victory, they embody excellence in
+            the sport.</p>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-4 md:grid-cols-2">
+        <div class="card">
+          <figure class="px-10 pt-10">
+            <div class="radial-progress text-error" style="--value:70;" role="progressbar"><span
+                class="text-black font-bold text-2xl">87%</span></div>
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title">Prayer Facility</h2>
+            <p class="text-base font-normal opacity-80">A serene space fostering spiritual reflection,
+              and inner peace.</p>
+          </div>
+        </div>
+        <div class="card">
+          <figure class="px-10 pt-10">
+            <div class="radial-progress text-success" style="--value:70;" role="progressbar"><span
+                class="text-black font-bold text-2xl">95%</span></div>
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title">Experienced Coach</h2>
+            <p class="text-base font-normal opacity-80">A seasoned mentor, shaping success through strategic guidance.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <figure class="px-10 pt-10">
+            <div class="radial-progress text-warning" style="--value:70;" role="progressbar"><span
+                class="text-black font-bold text-2xl">90%</span></div>
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title">Senior Player</h2>
+            <p class="text-base font-normal opacity-80">Seasoned athlete, a beacon of experience and leadership.</p>
+          </div>
+        </div>
+        <div class="card">
+          <figure class="px-10 pt-10">
+            <div class="radial-progress text-primary" style="--value:70;" role="progressbar"><span
+                class="text-black font-bold text-2xl">80%</span></div>
+          </figure>
+          <div class="card-body items-center text-center">
+            <h2 class="card-title">Training Ground</h2>
+            <p class="text-base font-normal opacity-80">The heartbeat of champions, where dedication meets sweat..</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    <hr class="border-dashed border-2 mt-10 mb-6 lg:mt-24 lg:mb-8">
+    <!-- Programme section -->
+    <section>
+      <div>
+        <div class="text-center w-auto space-y-4">
+          <h2 class="text-xl lg:text-3xl font-extrabold">Program Sections</h2>
+          <p class="text-sm lg:text-lg font-medium lg:w-3/5 m-auto opacity-80">Structured, informative, and engaging,
+            guiding participants through a comprehensive journey of learning and growth..</p>
+        </div>
+      </div>
+      <hr class="border-dashed border-2 mt-7 mb-6 lg:mt-15 lg:mb-8">
+      <div class="flex flex-col lg:flex-row gap-8 items-stretch">
+        <div
+          class="card w-full bg-[linear-gradient(45deg,rgba(0,0,0,0.8),rgba(0,0,0,0.4)),url('./Images/2.png')] bg-center bg-cover bg-no-repeat py-12">
+          <div class="card-body">
+            <h2 class="text-white font-semibold text-xl lg:text-2xl">Junior Programme</h2>
+            <p class="text-white font-normal text-sm lg:text-lg">Nurturing young talents with age-appropriate modules.
+              Focused on skill development, teamwork, and
+              fostering a love for the game.</p>
+            <div class="card-actions mt-3">
+              <button class="btn btn-error text-white">Register now!</button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="card w-full bg-[linear-gradient(45deg,rgba(0,0,0,0.8),rgba(0,0,0,0.4)),url('./Images/3.png')] bg-center bg-cover bg-no-repeat py-12">
+          <div class="card-body">
+            <h2 class="text-white font-semibold text-xl lg:text-2xl">Teenager Program</h2>
+            <p class="text-white font-normal text-sm lg:text-lg">Tailored for adolescent growth, blending skill
+              refinement, character development, and team dynamics.
+              Fosters a passion for excellence and camaraderie.</p>
+            <div class="card-actions mt-3">
+              <button class="btn btn-error text-white">Register Now!</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="card w-full bg-[linear-gradient(45deg,rgba(0,0,0,0.8),rgba(0,0,0,0.4)),url('./Images/3.png')] bg-center bg-cover bg-no-repeat py-12 mt-8">
+        <div class="card-body">
+          <h2 class="text-white font-semibold text-xl lg:text-2xl">Professional Program</h2>
+          <p class="text-white font-normal text-sm lg:text-lg lg:w-1/2">An elite training regimen designed for seasoned
+            athletes,
+            emphasizing advanced skills, strategic insights, and mental resilience to excel.</p>
+          <div class="card-actions mt-3">
+            <button class="btn btn-error text-white">Register Now!</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- New Product -->
+    <section>
+      <hr class="border-dashed border-2 mt-10 mb-6 lg:mt-24 lg:mb-8">
+      <div>
+        <div class="text-center w-auto space-y-4">
+          <h2 class="text-xl lg:text-3xl font-extrabold">Program Sections</h2>
+          <p class="text-sm lg:text-lg font-medium lg:w-3/5 m-auto opacity-80">Structured, informative, and engaging,
+            guiding participants through a comprehensive journey of learning and growth..</p>
+        </div>
+      </div>
+      <hr class="border-dashed border-2 mt-10 mb-6 lg:mt-15 lg:mb-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <div class="flex flex-col lg:flex-row card card-side bg-base-100 shadow-xl py-8 px-6">
+          <figure><img src="/images/5.png" alt="Movie" /></figure>
+          <div class="card-body">
+            <div class="flex items-center gap-4">
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-star text-amber-500"></i>
+                <span>5.00</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-eye"></i>
+                <span>20</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-regular fa-heart"></i>
+                <span>200</span>
+              </div>
+            </div>
+            <h2 class="card-title font-extrabold">Jersey For Coach</h2>
+            <p>A distinguished garment for coaches,symbolizing leadership.</p>
+            <div class="flex flex-col lg:flex-row lg:items-center gap-2 lg:gap-10">
+              <div>
+                <p class="text-base text-red-500 font-bold">Price-22.00$</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Delivery Fee : Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col lg:flex-row card card-side bg-base-100 shadow-xl py-8 px-6">
+          <figure><img src="/images/6.png" alt="Movie" /></figure>
+          <div class="card-body">
+            <div class="flex items-center gap-4">
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-star text-amber-500"></i>
+                <span>5.00</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-eye"></i>
+                <span>20</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-regular fa-heart"></i>
+                <span>200</span>
+              </div>
+            </div>
+            <h2 class="card-title font-extrabold">World Cup Flags Football</h2>
+            <p>A global celebration of diversity and sportsmanship.</p>
+            <div class="flex flex-col lg:flex-row lg:items-center gap-2 lg:gap-10">
+              <div>
+                <p class="text-base text-red-500 font-bold">Price-22.00$</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Delivery Fee : Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col lg:flex-row card card-side bg-base-100 shadow-xl py-8 px-6">
+          <figure><img src="/images/7.png" alt="Movie" /></figure>
+          <div class="card-body">
+            <div class="flex items-center gap-4">
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-star text-amber-500"></i>
+                <span>5.00</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-eye"></i>
+                <span>20</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-regular fa-heart"></i>
+                <span>200</span>
+              </div>
+            </div>
+            <h2 class="card-title font-extrabold">Cap For Hockeys</h2>
+            <p>Stylish headgear designed for hockey enthusiasts.</p>
+            <div class="flex flex-col lg:flex-row lg:items-center gap-2 lg:gap-10">
+              <div>
+                <p class="text-base text-red-500 font-bold">Price-22.00$</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Delivery Fee : Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col lg:flex-row card card-side bg-base-100 shadow-xl py-8 px-6">
+          <figure><img src="/images/8.png" alt="Movie" /></figure>
+          <div class="card-body">
+            <div class="flex items-center gap-4">
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-star text-amber-500"></i>
+                <span>5.00</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-eye"></i>
+                <span>20</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-regular fa-heart"></i>
+                <span>200</span>
+              </div>
+            </div>
+            <h2 class="card-title font-extrabold">Cap For Hockeys</h2>
+            <p>Stylish headgear designed for hockey enthusiasts.</p>
+            <div class="flex flex-col lg:flex-row lg:items-center gap-2 lg:gap-10">
+              <div>
+                <p class="text-base text-red-500 font-bold">Price-22.00$</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Delivery Fee : Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col lg:flex-row card card-side bg-base-100 shadow-xl py-8 px-6">
+          <figure><img src="/images/9.png" alt="Movie" /></figure>
+          <div class="card-body">
+            <div class="flex items-center gap-4">
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-star text-amber-500"></i>
+                <span>5.00</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-eye"></i>
+                <span>20</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-regular fa-heart"></i>
+                <span>200</span>
+              </div>
+            </div>
+            <h2 class="card-title font-extrabold">Cap For Hockeys</h2>
+            <p>Stylish headgear designed for hockey enthusiasts.</p>
+            <div class="flex flex-col lg:flex-row lg:items-center gap-2 lg:gap-10">
+              <div>
+                <p class="text-base text-red-500 font-bold">Price-22.00$</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Delivery Fee : Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col lg:flex-row card card-side bg-base-100 shadow-xl py-8 px-6">
+          <figure><img src="/images/10.png" alt="Movie" /></figure>
+          <div class="card-body">
+            <div class="flex items-center gap-4">
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-star text-amber-500"></i>
+                <span>5.00</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-solid fa-eye"></i>
+                <span>20</span>
+              </div>
+              <div class="flex items-center gap-1">
+                <i class="fa-regular fa-heart"></i>
+                <span>200</span>
+              </div>
+            </div>
+            <h2 class="card-title font-extrabold">Cap For Hockeys</h2>
+            <p>Stylish headgear designed for hockey enthusiasts.</p>
+            <div class="flex flex-col lg:flex-row lg:items-center gap-2 lg:gap-10">
+              <div>
+                <p class="text-base text-red-500 font-bold">Price-22.00$</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Delivery Fee : Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Client Quesstion -->
+    <section>
+      <hr class="border-dashed border-2 mt-10 mb-6 lg:mt-24 lg:mb-8">
+      <div>
+        <div class="text-center w-auto space-y-4">
+          <h2 class="text-xl lg:text-3xl font-extrabold">Clients Question</h2>
+          <p class="text-sm lg:text-lg font-medium lg:w-3/5 m-auto opacity-80">Inquiries from valued clients seeking
+            information, guidance, or clarification regarding products, services, or related matters for optimal
+            understanding and satisfaction.</p>
+        </div>
+      </div>
+      <hr class="border-dashed border-2 mt-10 mb-6 lg:mt-15 lg:mb-8">
+      <div class="flex flex-col lg:flex-row gap-10">
+        <div class="flex flex-1"> <img src="Images/11.png" alt="">
+        </div>
+        <div class="flex flex-1 flex-col gap-4">
+          <div class="collapse collapse-plus"> <input type="radio" name="my-accordion-3" checked="checked" />
+            <div class="collapse-title text-xl font-bold"> Our Equipment </div>
+            <div class="collapse-content">
+              <p>Dolor sit amet consectetur. Ut urna diam quis sagittis. Elit elit enim sagittis turpis in magna.</p>
+            </div>
+          </div>
+          <hr>
+          <div class="collapse collapse-plus"> <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title text-xl font-bold"> Hockey Training </div>
+            <div class="collapse-content">
+              <p>Elevate your game with structured sessions focusing on skill development, fitness, and strategic
+                understanding. Professional coaching to unleash your full potential on the ice.</p>
+            </div>
+          </div>
+          <hr>
+          <div class="collapse collapse-plus"> <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title text-xl font-bold"> Private Lessons </div>
+            <div class="collapse-content">
+              <p>Tailored one-on-one instruction, personalized to individual needs. Enhance skills, build confidence,
+                and accelerate progress with dedicated guidance and feedback.</p>
+            </div>
+          </div>
+          <hr>
+          <div class="collapse collapse-plus"> <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title text-xl font-bold"> Skill Touring </div>
+            <div class="collapse-content">
+              <p>Embark on an exhilarating adventure, exploring snow-covered landscapes. Navigate backcountry terrain,
+                combining the thrill of skiing with the serenity of nature.</p>
+            </div>
+          </div>
+          <hr>
+          <div class="collapse collapse-plus"> <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title text-xl font-bold"> Pricing </div>
+            <div class="collapse-content">
+              <p>Clear and transparent presentation of costs for products or services. Explore our pricing options,
+                ensuring simplicity, value, and flexibility to meet your needs.</p>
+            </div>
+          </div>
+          <hr>
+          <div class="collapse collapse-plus"> <input type="radio" name="my-accordion-3" />
+            <div class="collapse-title text-xl font-bold"> Booking </div>
+            <div class="collapse-content">
+              <p>Secure your spot or reservation for an event, service, or experience. Simplify the process and ensure
+                availability through easy and efficient online or in-person booking systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Get in Touch Section -->
+    <section>
+      <hr class="border-dashed border-2 mt-10 mb-6 lg:mt-24 lg:mb-8">
+      <div>
+        <div class="text-center w-auto space-y-4">
+          <h2 class="text-xl lg:text-3xl font-extrabold">Get In Touch</h2>
+          <p class="text-sm lg:text-lg font-medium lg:w-3/5 m-auto opacity-80">Reach out and connect with us. Whether
+            you have inquiries, feedback, or collaboration ideas, we welcome communication for a meaningful
+            interaction.</p>
+        </div>
+      </div>
+      <hr class="border-dashed border-2 mt-10 mb-6 lg:mt-15 lg:mb-8">
+      <div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="grid-cols-1">
+            <div>
+              <div class="rounded-2xl bg-[#BCED6D1A] p-8"> <img src="Images/Group 1171275317.png" alt="">
+                <p class="opacity-50 mt-5 mb-1">Phone Number:</p>
+                <p class="font-bold text-lg">(+62) 123-321-543</p>
+              </div>
+            </div>
+            <div class="my-6">
+              <div class="rounded-2xl bg-[#FDDD5F1A] p-8"> <img src="Images/Group 1171275318.png" alt="">
+                <p class="opacity-50 mt-5 mb-1">Phone Number:</p>
+                <p class="font-bold text-lg">(+62) 123-321-543</p>
+              </div>
+            </div>
+            <div>
+              <div class="rounded-2xl bg-[#BCED6D1A] p-8"> <img src="Images/Group 1171275317.png" alt="">
+                <p class="opacity-50 mt-5 mb-1">Phone Number:</p>
+                <p class="font-bold text-lg">(+62) 123-321-543</p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-2">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <div class="w-full"><label for="" class="
+                  font-extrabold text-xl">Your name</label><input type="text" placeholder="Enter your Full Name"
+                  class="input input-bordered input-md w-full mt-4" /></div>
+              <div class="w-full"><label for="" class="
+                  font-extrabold text-xl mb-4">Your Email</label><input type="email" placeholder="Enter your email"
+                  class="input input-bordered input-md w-full mt-4" />
+              </div>
+              <div class="w-full"><label for="" class="
+                  font-extrabold text-xl mb-4">Subject</label><input type="text" placeholder="Enter Your subject"
+                  class="input input-bordered input-md w-full mt-4" /></div>
+              <div class="w-full"><label for="" class="
+                  font-extrabold text-xl mb-4">Number</label><input type="number" placeholder="Enter your Phone Number"
+                  class="input input-bordered input-md w-full mt-4" /></div>
+            </div>
+            <div class="my-6"><label for="" class="font-extrabold text-xl mb-4">Message</label><textarea
+                class="textarea textarea-bordered w-full" rows="9" placeholder="Write your message"></textarea>
+            </div>
+            <div>
+              <button class="btn btn-error w-full">Register Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-lg bg-base-200 p-10 my-8">
+          <div>
+            <h3 class="text-2xl font-extrabold text-center">Social Media</h3>
+          </div>
+          <div class="text-center mt-4 space-x-3">
+            <i class="fa-brands fa-twitter text-xl"></i>
+            <i class="fa-brands fa-facebook text-xl"></i>
+            <i class="fa-brands fa-instagram text-xl"></i>
+            <i class="fa-brands fa-github text-xl"></i>
+          </div>
+        </div>
+    </section>
+  </main>
+  <footer class="pt-10">
+    <div class="bg-black grid grid-cols-1 lg:grid-cols-4 p-20">
+      <div class="space-y-3">
+        <h4 class="text-2xl text-white font-bold">Get In Touch</h4>
+        <p class="text-lg text-white opacity-50 w-9/12">Dit amet consectetur. Condimentum adipiscing aliquam turpis
+          placerat
+          dolor. Purus
+          urna in sit nullam proin.
+        </p>
+        <div class="space-y-1">
+          <div class="space-x-2"> <i class="fa-solid fa-envelope text-red-700"></i>
+            <span class="text-white">hockeys@support.com</span>
+          </div>
+          <div class="space-x-2">
+            <i class="fa-solid fa-phone text-red-700"></i>
+            <span class="text-white">(+62) 123-321-543</span>
+          </div>
+        </div>
+      </div>
+      <div class="space-y-2">
+        <h4 class="text-2xl text-white font-bold">Company</h4>
+        <p class="text-lg text-white opacity-50 w-1/2">About us
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Leadership
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Careers
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">News & Article
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Legal Notice
+        </p>
+      </div>
+      <div class="space-y-2">
+        <h4 class="text-2xl text-white font-bold">Support</h4>
+        <p class="text-lg text-white opacity-50 w-1/2">Help Center
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">FAQ
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Ticket Support
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Contact Us
+        </p>
+      </div>
+      <div class="space-y-2">
+        <h4 class="text-2xl text-white font-bold">Services</h4>
+        <p class="text-lg text-white opacity-50 w-1/2">Academy
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Group Lesson
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Private Lesson
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Hockeys for kids
+        </p>
+        <p class="text-lg text-white opacity-50 w-1/2">Hockeys for Adult
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
